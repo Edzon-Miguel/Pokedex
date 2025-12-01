@@ -1,0 +1,237 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  --poke-red: #dc0a2d;       
+  --poke-dark-red: #8b0000;   
+  --poke-blue: #235ba8;      
+  --poke-yellow: #ffcb05;     
+  --poke-bg-gray: #f0f2f5;    
+  --poke-card-bg: #ffffff;    
+  --poke-dark-bg: #1c1c1c;    
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--poke-bg-gray);
+  color: #333;
+  min-height: 100vh; 
+}
+
+header, nav, .header-container {
+  background-color: var(--poke-red);
+  color: white;
+  padding: 1rem 2rem;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  border-bottom: 5px solid var(--poke-dark-red);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1, .header-title {
+    margin: 0;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+main, .main-container {
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: var(--poke-card-bg); 
+    border-radius: 20px;
+    border: 8px solid var(--poke-red);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15), inset 0 0 20px rgba(0,0,0,0.05); /* Sombra e interior sutil */
+}
+
+.hero-panel-pokedex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--poke-dark-bg); 
+    color: white;
+    padding: 40px 50px;
+    border-radius: 15px;
+    margin-bottom: 40px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+    border: 5px solid var(--poke-dark-red);
+}
+
+.hero-content h1 {
+    font-size: 2.5rem;
+    color: var(--poke-yellow);
+    border-bottom: 2px dashed #666;
+    padding-bottom: 10px;
+    margin-top: 0;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
+.hero-image-container {
+    padding: 10px;
+    background-color: var(--poke-red);
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 0 20px rgba(255, 255, 255, 0.5);
+    flex-shrink: 0; /* Evita que la imagen se achique */
+}
+
+.hero-pokemon-image {
+    width: 200px; 
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.7)); 
+}
+
+
+.pokedex-page-content {
+    padding: 30px;
+}
+
+.pokedex-title {
+    color: var(--poke-red);
+    border-bottom: 3px solid var(--poke-yellow);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    font-size: 2.2rem;
+}
+
+.pokedex-subtitle {
+    color: var(--poke-blue);
+    margin-top: 30px;
+    margin-bottom: 15px;
+    font-size: 1.6rem;
+}
+
+.tech-list {
+    list-style: none; 
+    padding-left: 0;
+}
+
+.tech-list li {
+    background-color: var(--poke-bg-gray);
+    margin-bottom: 8px;
+    padding: 10px 15px;
+    border-radius: 5px;
+    border-left: 5px solid var(--poke-blue); 
+    font-weight: 500;
+}
+
+.pokelist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 25px;
+  padding: 20px 0;
+}
+
+
+.pokemon-card {
+  background-color: var(--poke-card-bg);
+  border-radius: 15px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 10px 15px -3px rgba(0,0,0,0.15);
+  border: 3px solid #e5e7eb;
+  transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.pokemon-card:hover {
+    transform: translateY(-5px); 
+    border-color: var(--poke-blue);
+    box-shadow: 0 15px 20px rgba(0,0,0,0.2);
+}
+
+.pokemon-card img {
+    width: 140px;
+    height: 140px;
+    background-color: var(--poke-bg-gray);
+    border-radius: 50%; 
+    padding: 15px;
+    border: 4px solid #ddd;
+    display: block;
+    margin: 0 auto 15px auto; 
+}
+
+.pokemon-card h2, .pokemon-card h3 {
+    text-transform: capitalize; 
+    color: #333;
+    margin: 10px 0 5px 0;
+    font-size: 1.4rem;
+}
+
+.pokemon-card p, .pokemon-id {
+    color: #333;
+    font-weight: bold;
+    background-color: var(--poke-yellow);
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 20px;
+    margin-top: 10px;
+    border: 1px solid #e0b400;
+}
+
+button, .btn-pokedex {
+  background-color: var(--poke-blue);
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+  border-bottom: 4px solid #1a4580; 
+}
+
+button:hover, .btn-pokedex:hover {
+  background-color: #357abd;
+}
+
+button:active, .btn-pokedex:active {
+    transform: translateY(2px);
+    border-bottom: 2px solid #1a4580;
+}
+
+button, .btn-pokedex {
+    display: none !important;
+}
+
+@media (max-width: 768px) {
+    main, .main-container {
+        margin: 20px;
+        padding: 10px;
+        border-width: 5px;
+    }
+
+    .hero-panel-pokedex {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px;
+    }
+    
+    .hero-image-container {
+        margin-top: 20px;
+        order: 1; 
+    }
+
+    .hero-content {
+        order: 2;
+    }
+
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .pokelist-grid {
+        grid-template-columns: 10fr; 
+        gap: 15px;
+    }
+}
